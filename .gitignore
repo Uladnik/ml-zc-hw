@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.vscode/
+*.keras
+*.h5
+*.zip
+*.pt
+*.pth
+**/data/
+**/clothing-dataset-small/
