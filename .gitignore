@@ -224,3 +224,23 @@ __marimo__/
 *.pth
 **/data/
 **/clothing-dataset-small/
+
+# Virtual environments & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Datasets & archives
+**/data/
+**/clothing-dataset-small/
+*.zip
+*.tar.gz
+
+# Model weights & checkpoints
+*.keras
+*.h5
+*.pt
+*.pth
+*.onnx

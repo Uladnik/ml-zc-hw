@@ -1,0 +1,10 @@
+version: '5.6.1'
+services:
+  clothing-model:
+    image: clothing-model:v1
+  gateway:
+    image: clothing-gateway:v1
+    environment:
+      - TF_SERVING_HOST=clothing-model:8500
+    ports:
+      - "9696:9696"
